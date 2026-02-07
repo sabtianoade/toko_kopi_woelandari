@@ -1,0 +1,16 @@
+.kasir-card {
+    background: #f0f3f5;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border-top: 5px solid #e67e22;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.kasir-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+.kasir-card h5 {
+    font-weight: 700;
+    color: #34495e;
+}

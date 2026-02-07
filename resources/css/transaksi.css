@@ -1,0 +1,7 @@
+.table-transaksi th {
+    background: #dfe6e9;
+    font-weight: 600;
+}
+.table-transaksi td, .table-transaksi th {
+    vertical-align: middle;
+}

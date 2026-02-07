@@ -1,0 +1,197 @@
+body {
+    background: black;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    color: #f9fafb;
+}
+
+.page-title {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.card {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,.1);
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.98);
+    color: #1f2937;
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,.2);
+}
+
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,.1);
+    background: white;
+}
+
+.table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+}
+
+.table tbody tr:hover {
+    background: rgba(102, 126, 234, 0.1);
+    transition: background 0.3s ease;
+}
+
+.table tbody td {
+    color: #374151;
+    font-weight: 500;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #e2e8f0;
+    transition: border-color 0.3s ease;
+    color: #1f2937;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.badge {
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #6b7280;
+}
+
+.transaction-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+.table-transaksi {
+    background: white;
+    border-radius: 12px;
+}
+
+.btn-action {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-action:hover {
+    transform: scale(1.05);
+}
+
+/* Enhanced button visibility - SUPER VISIBLE */
+.btn-primary, .bg-blue-500, .bg-green-500, .bg-yellow-500, .bg-red-500,
+.btn-success, .bg-purple-500, .bg-indigo-500, .bg-pink-500, .bg-teal-500 {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4) !important;
+    border: 3px solid rgba(255,255,255,0.8) !important;
+    position: relative !important;
+    z-index: 10 !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 0.75rem 1.5rem !important;
+    min-height: 48px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.btn-primary:hover, .bg-blue-500:hover, .bg-green-500:hover, .bg-yellow-500:hover, .bg-red-500:hover,
+.btn-success:hover, .bg-purple-500:hover, .bg-indigo-500:hover, .bg-pink-500:hover, .bg-teal-500:hover {
+    box-shadow: 0 12px 35px rgba(0,0,0,0.6) !important;
+    transform: translateY(-3px) scale(1.05) !important;
+    border-color: white !important;
+}
+
+/* Make ALL buttons extremely visible */
+button, .btn, a[role="button"], input[type="submit"], input[type="button"] {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24) !important;
+    color: white !important;
+    border: 3px solid #fff !important;
+    box-shadow: 0 6px 20px rgba(255,107,107,0.6) !important;
+    font-weight: 700 !important;
+    font-size: 1.1rem !important;
+    padding: 0.75rem 1.5rem !important;
+    border-radius: 12px !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    z-index: 100 !important;
+    min-height: 50px !important;
+}
+
+button:hover, .btn:hover, a[role="button"]:hover, input[type="submit"]:hover, input[type="button"]:hover {
+    background: linear-gradient(135deg, #ff5252, #d84315) !important;
+    transform: translateY(-3px) scale(1.08) !important;
+    box-shadow: 0 10px 30px rgba(255,82,82,0.8) !important;
+    border-color: #fff !important;
+}
+
+/* Specific button colors */
+.bg-blue-500 { background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important; }
+.bg-green-500 { background: linear-gradient(135deg, #10b981, #059669) !important; }
+.bg-yellow-500 { background: linear-gradient(135deg, #f59e0b, #d97706) !important; }
+.bg-red-500 { background: linear-gradient(135deg, #ef4444, #dc2626) !important; }
+.bg-purple-500 { background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important; }
+.bg-indigo-500 { background: linear-gradient(135deg, #6366f1, #4f46e5) !important; }
+
+/* Ensure text contrast */
+.text-gray-900 {
+    color: #111827 !important;
+}
+
+.text-gray-600 {
+    color: #4b5563 !important;
+}
+
+.text-gray-500 {
+    color: #6b7280 !important;
+}
+
+/* Make create buttons extra visible */
+a[href*="create"] {
+    animation: pulse 2s infinite;
+    position: relative;
+}
+
+a[href*="create"]:before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #10b981, #059669);
+    border-radius: inherit;
+    z-index: -1;
+    opacity: 0.7;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { opacity: 0.7; }
+    to { opacity: 1; }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
